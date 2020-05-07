@@ -1,0 +1,1 @@
+<a href="http://joombig.com/demo-extensions1/index.php/demo/banner-content-artcile-slideshow">BANNER CONTENT ARTCILE 
